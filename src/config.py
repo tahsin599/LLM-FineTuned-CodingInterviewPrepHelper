@@ -1,5 +1,3 @@
-# src/config.py
-
 import torch
 
 MODEL_NAME = "distilgpt2"

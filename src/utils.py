@@ -1,5 +1,3 @@
-# src/utils.py
-
 import torch
 
 def save_model(model, path):

@@ -1,5 +1,3 @@
-# src/inference_base.py
-
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from config import MODEL_NAME, DEVICE
 

@@ -1,5 +1,3 @@
-# src/dataset.py
-
 from datasets import load_dataset
 from transformers import AutoTokenizer
 from config import MODEL_NAME, MAX_LENGTH
@@ -14,11 +12,11 @@ def load_data(path):
     tokenizer.pad_token = tokenizer.eos_token
 
     def tokenize(example):
-        # 🔹 build prompt
+        
         prompt = f"### Instruction:\n{example['instruction']}\n### Output:\n"
         full_text = prompt + example["output"]
 
-        # 🔹 tokenize full text
+        
         tokenized = tokenizer(
             full_text,
             truncation=True,
@@ -26,7 +24,7 @@ def load_data(path):
             max_length=MAX_LENGTH
         )
 
-        # 🔥 CRITICAL PART: label masking
+        
         labels = tokenized["input_ids"].copy()
 
         # tokenize prompt separately
@@ -45,7 +43,7 @@ def load_data(path):
 
         return tokenized
 
-    # apply tokenization
+    
     dataset = dataset.map(tokenize, remove_columns=dataset.column_names)
 
     return dataset, tokenizer

@@ -1,5 +1,3 @@
-# src/compare.py
-
 from inference_base import generate_base
 from inference_finetuned import generate_finetuned
 
@@ -13,10 +11,10 @@ def compare(prompt):
     base = generate_base(prompt)
     fine = generate_finetuned(prompt)
 
-    print("🔵 BASE MODEL:\n")
+    print(" BASE MODEL:\n")
     print(base)
 
-    print("\n🟢 FINE-TUNED MODEL:\n")
+    print("\n FINE-TUNED MODEL:\n")
     print(fine)
 
 

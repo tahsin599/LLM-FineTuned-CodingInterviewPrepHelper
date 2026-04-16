@@ -9,7 +9,7 @@ def train():
     model = load_model()
 
     data_collator = DataCollatorForLanguageModeling(
-        tokenizer=tokenizer,   # ✅ FIXED HERE
+        tokenizer=tokenizer,  
         mlm=False
     )
 
@@ -20,7 +20,7 @@ def train():
         learning_rate=LR,
         logging_steps=10,
         save_steps=200,
-        fp16=False,   # safer for CPU
+        fp16=False,   
         report_to="none"
     )
 

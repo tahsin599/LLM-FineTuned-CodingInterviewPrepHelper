@@ -1,5 +1,3 @@
-# src/inference_finetuned.py
-
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from peft import PeftModel
 from config import MODEL_NAME, OUTPUT_DIR, DEVICE
@@ -31,5 +29,5 @@ def generate_finetuned(prompt):
 
 if __name__ == "__main__":
     prompt = "### Instruction:\nSolve Two Sum problem\n### Output:\n"
-    print("🟢 FINE-TUNED MODEL OUTPUT:\n")
+    print(" FINE-TUNED MODEL OUTPUT:\n")
     print(generate_finetuned(prompt))
