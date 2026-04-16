@@ -1,20 +1,964 @@
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nTwo Sum\nGiven an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.\n### Output:\nUse a hash map to store each number and its index. For each element, check if target - num exists in the map. Return indices when found. Time complexity O(n)."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nValid Parentheses\n### Output:\nUse a stack. Push opening brackets, and for closing brackets check if stack top matches. If mismatch return false."}
-{"text":"### Instruction:\nGive a hint\n### Input:\nLongest Substring Without Repeating Characters\n### Output:\nUse sliding window with a hashmap to track last seen index of characters."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nBest Time to Buy and Sell Stock\n### Output:\nTrack minimum price so far and compute maximum profit at each step."}
-{"text":"### Instruction:\nExplain approach\n### Input:\nBinary Search\n### Output:\nDivide array into halves and compare mid element. Reduce search space logarithmically O(log n)."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nMerge Two Sorted Lists\n### Output:\nUse two pointers to compare nodes and build a new merged linked list."}
-{"text":"### Instruction:\nDebug the code\n### Input:\nfor i in range(5)\n    print(i)\n### Output:\nMissing colon after for loop. Correct version: for i in range(5): print(i)."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nClimbing Stairs\n### Output:\nDynamic programming. dp[i] = dp[i-1] + dp[i-2] (Fibonacci pattern)."}
-{"text":"### Instruction:\nExplain concept\n### Input:\nHashing in data structures\n### Output:\nHashing maps keys to values using a hash function for O(1) average lookup."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nMaximum Subarray\n### Output:\nUse Kadane’s algorithm to track current sum and reset if it becomes negative."}
-{"text":"### Instruction:\nGive hint\n### Input:\nNumber of Islands\n### Output:\nUse DFS or BFS to traverse connected components in a grid."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nReverse Linked List\n### Output:\nUse three pointers: prev, curr, next to reverse links iteratively."}
-{"text":"### Instruction:\nExplain concept\n### Input:\nStack vs Queue\n### Output:\nStack is LIFO (Last In First Out), Queue is FIFO (First In First Out)."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nFind Duplicate Number\n### Output:\nUse Floyd’s cycle detection algorithm or hash set to detect duplicates."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nGroup Anagrams\n### Output:\nUse a hashmap where key is sorted string and value is list of anagrams."}
-{"text":"### Instruction:\nGive hint\n### Input:\nLongest Palindromic Substring\n### Output:\nExpand around center technique for each index."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nMinimum Depth of Binary Tree\n### Output:\nUse BFS level order traversal and return first leaf level."}
-{"text":"### Instruction:\nExplain concept\n### Input:\nBig O notation\n### Output:\nIt describes the worst-case time complexity growth rate of an algorithm."}
-{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nRotate Array\n### Output:\nReverse entire array, then reverse first k and remaining parts."}
-{"text":"### Instruction:\nDebug code\n### Input:\nprint('Hello World'\n### Output:\nMissing closing parenthesis in print statement."}
+{
+  "instruction": "Solve the Two Sum problem",
+  "output": "Use a hashmap to store each number and its index. Iterate through the array, and for each element check if target - current exists in the map. If yes, return the indices. This gives O(n) time complexity."
+}
+{
+  "instruction": "Give a hint for Longest Substring Without Repeating Characters",
+  "output": "Use a sliding window with a hashmap to track the last seen index of each character and move the left pointer when duplicates appear."
+}
+{
+  "instruction": "Solve Best Time to Buy and Sell Stock",
+  "output": "Keep track of the minimum price seen so far and calculate profit at each step. Update maximum profit accordingly. This runs in O(n) time."
+}
+{
+  "instruction": "Explain Binary Search",
+  "output": "Binary search works on sorted arrays by repeatedly dividing the search space in half. Compare the middle element with the target and eliminate one half each time. Time complexity is O(log n)."
+}
+{
+  "instruction": "Solve Merge Two Sorted Lists",
+  "output": "Use two pointers to iterate through both linked lists. Compare current nodes and attach the smaller one to the result list. Continue until both lists are fully merged."
+}
+{
+  "instruction": "Fix the bug in code",
+  "output": "The issue is a missing colon after the for loop declaration. Add ':' at the end of the loop definition."
+}
+{
+  "instruction": "Explain Stack data structure",
+  "output": "A stack follows Last In First Out (LIFO). Elements are added and removed from the top. Common operations include push, pop, and peek."
+}
+{
+  "instruction": "Solve Maximum Subarray",
+  "output": "Use Kadane’s algorithm. Maintain a running sum and reset it to zero if it becomes negative. Track the maximum sum seen so far."
+}
+{
+  "instruction": "Give a hint for Number of Islands",
+  "output": "Treat the grid as a graph and use DFS or BFS to count connected components of land cells."
+}
+{
+  "instruction": "Solve Reverse Linked List",
+  "output": "Use three pointers: prev, curr, and next. Reverse the direction of each link while traversing the list."
+}
+{
+  "instruction": "Explain Dynamic Programming",
+  "output": "Dynamic Programming solves problems by breaking them into smaller overlapping subproblems and storing results to avoid recomputation."
+}
+{
+  "instruction": "Solve Climbing Stairs",
+  "output": "This follows Fibonacci pattern. Number of ways to reach step i is sum of ways to reach i-1 and i-2."
+}
+{
+  "instruction": "Explain HashMap",
+  "output": "A HashMap stores key-value pairs and allows average O(1) time complexity for insertion, deletion, and lookup operations."
+}
+{
+  "instruction": "Fix the bug in code",
+  "output": "The print statement is missing a closing parenthesis. Add ')' to fix the syntax error."
+}
+{
+  "instruction": "Solve Group Anagrams",
+  "output": "Use a hashmap where the key is the sorted string and the value is a list of words that match that sorted pattern."
+}
+{
+  "instruction": "Give a hint for Longest Palindromic Substring",
+  "output": "Try expanding around each character (and between characters) as the center of a palindrome."
+}
+{
+  "instruction": "Explain Queue data structure",
+  "output": "A queue follows First In First Out (FIFO). Elements are inserted at the rear and removed from the front."
+}
+{
+  "instruction": "Solve Rotate Array",
+  "output": "Reverse the entire array, then reverse the first k elements and the remaining elements separately."
+}
+{
+  "instruction": "Explain Big O notation",
+  "output": "Big O notation describes the upper bound of an algorithm’s time or space complexity as input size grows."
+}
+{
+  "instruction": "Solve Valid Parentheses",
+  "output": "Use a stack to push opening brackets. When a closing bracket appears, check if it matches the top of the stack."
+}
+{
+  "instruction": "Explain BFS vs DFS",
+  "output": "BFS explores level by level using a queue, while DFS explores depth-first using recursion or a stack."
+}
+{
+  "instruction": "Solve Find Duplicate Number",
+  "output": "Use Floyd’s cycle detection algorithm or a hash set to detect duplicates in linear time."
+}
+{
+  "instruction": "Explain Recursion",
+  "output": "Recursion is a technique where a function calls itself with smaller inputs until reaching a base case."
+}
+{
+  "instruction": "Solve Container With Most Water",
+  "output": "Use two pointers at both ends. Move the pointer with the smaller height inward to maximize area."
+}
+{
+  "instruction": "Give a hint for Coin Change problem",
+  "output": "Use dynamic programming to compute minimum coins required for each amount up to the target."
+}
+{
+  "instruction": "Explain Quick Sort",
+  "output": "Quick sort picks a pivot, partitions elements into less-than and greater-than groups, and recursively sorts each group. Average O(n log n)."
+}
+{
+  "instruction": "Solve Merge Intervals",
+  "output": "Sort intervals by start time, then iterate and merge overlapping intervals by comparing current end with next start."
+}
+{
+  "instruction": "Explain Trie data structure",
+  "output": "A trie is a tree-like structure for storing strings, where each node represents a character. It enables fast prefix searches."
+}
+{
+  "instruction": "Solve Palindrome Number",
+  "output": "Convert to string and compare with reverse, or reverse half the number and compare with the other half to avoid overflow."
+}
+{
+  "instruction": "Explain Graph representation",
+  "output": "Graphs can be represented using adjacency lists (space-efficient) or adjacency matrices (fast edge lookup)."
+}
+{
+  "instruction": "Solve Single Number",
+  "output": "Use XOR on all elements. XOR of two same numbers cancels out, leaving the unique number."
+}
+{
+  "instruction": "Explain Heap data structure",
+  "output": "A heap is a complete binary tree where each node is ≤ (min-heap) or ≥ (max-heap) its children. Used for priority queues."
+}
+{
+  "instruction": "Solve Subtree of Another Tree",
+  "output": "Traverse the main tree and check if any node matches the root of the subtree, then recursively compare both trees."
+}
+{
+  "instruction": "Explain Linked List cycle detection",
+  "output": "Use Floyd’s cycle detection algorithm: two pointers moving at different speeds; if they meet, a cycle exists."
+}
+{
+  "instruction": "Solve Happy Number",
+  "output": "Use a set to detect cycles. Replace number with sum of squares of its digits. If you reach 1, it's happy; if a cycle appears, it's not."
+}
+{
+  "instruction": "Explain Memoization",
+  "output": "Memoization is a DP technique that caches results of expensive function calls and returns cached result when same inputs occur again."
+}
+{
+  "instruction": "Solve Majority Element",
+  "output": "Use Boyer-Moore Voting Algorithm: keep a candidate and count, increment on match, decrement otherwise. The final candidate is majority."
+}
+{
+  "instruction": "Explain Space complexity",
+  "output": "Space complexity measures the extra memory an algorithm uses relative to input size, including auxiliary space and input storage."
+}
+{
+  "instruction": "Solve Product of Array Except Self",
+  "output": "Compute prefix products and suffix products in two passes, then multiply them to get result without using division."
+}
+{
+  "instruction": "Explain Backtracking",
+  "output": "Backtracking incrementally builds candidates and abandons a branch (backtracks) when it cannot lead to a valid solution."
+}
+{
+  "instruction": "Solve Set Matrix Zeroes",
+  "output": "Use first row and column as markers. Iterate to mark zero rows/cols, then set zeros in a second pass."
+}
+{
+  "instruction": "Explain Greedy algorithms",
+  "output": "Greedy algorithms make locally optimal choices at each step, hoping to find a global optimum. Works for some problems like coin change."
+}
+{
+  "instruction": "Solve Spiral Matrix",
+  "output": "Use four boundaries (top, bottom, left, right) and traverse in layers, shrinking boundaries after each loop."
+}
+{
+  "instruction": "Explain Dijkstra's algorithm",
+  "output": "Dijkstra finds shortest paths from a source to all nodes in a weighted graph using a priority queue and relaxation."
+}
+{
+  "instruction": "Solve LRU Cache",
+  "output": "Use a hashmap for O(1) lookup and a doubly linked list to maintain usage order. Move accessed items to head."
+}
+{
+  "instruction": "Explain topological sort",
+  "output": "Topological sort orders nodes in a DAG such that for every edge u→v, u comes before v. Use Kahn's algorithm or DFS."
+}
+{
+  "instruction": "Solve Insert Interval",
+  "output": "Add all intervals ending before new interval start, merge overlapping, then add remaining intervals."
+}
+{
+  "instruction": "Explain String matching algorithms",
+  "output": "KMP uses prefix function to avoid redundant comparisons; Rabin-Karp uses rolling hash for average O(n+m) time."
+}
+{
+  "instruction": "Solve Word Break",
+  "output": "Use DP: dp[i] indicates if substring s[0:i] can be segmented. For each i, check if dp[j] and s[j:i] in dictionary."
+}
+{
+  "instruction": "Explain Bit manipulation basics",
+  "output": "Bitwise operators: AND (&), OR (|), XOR (^), NOT (~), left shift (<<), right shift (>>). Useful for flag operations."
+}
+{
+  "instruction": "Solve House Robber",
+  "output": "Use DP: rob[i] = max(rob[i-1], rob[i-2] + nums[i]). Cannot rob adjacent houses."
+}
+{
+  "instruction": "Explain Divide and Conquer",
+  "output": "Divide and conquer breaks a problem into subproblems, solves them recursively, then combines results."
+}
+{
+  "instruction": "Solve Jump Game",
+  "output": "Maintain the farthest reachable index. Iterate through array, if current index > farthest, return false; update farthest."
+}
+{
+  "instruction": "Explain Kruskal's algorithm",
+  "output": "Kruskal finds MST by sorting edges and adding them if they don't form a cycle (using union-find)."
+}
+{
+  "instruction": "Solve Subsets",
+  "output": "Use backtracking or iterative bitmask approach: for each element, either include or exclude it."
+}
+{
+  "instruction": "Explain Quick Select",
+  "output": "Quick select finds kth smallest element using partition like quicksort, recursing only on one side. Average O(n)."
+}
+{
+  "instruction": "Solve Permutations",
+  "output": "Use backtracking with a visited array to avoid reuse. Swap elements for in-place generation."
+}
+{
+  "instruction": "Explain AVL tree",
+  "output": "AVL tree is a self-balancing BST where height difference between left and right subtrees is at most 1."
+}
+{
+  "instruction": "Solve Minimum Path Sum",
+  "output": "Use DP: dp[i][j] = grid[i][j] + min(dp[i-1][j], dp[i][j-1]) with boundaries handled."
+}
+{
+  "instruction": "Explain Monte Carlo vs Las Vegas algorithms",
+  "output": "Monte Carlo may give wrong answer with bounded probability; Las Vegas always gives correct answer but runtime may vary."
+}
+{
+  "instruction": "Solve Course Schedule",
+  "output": "Detect cycle in directed graph using DFS with three states or Kahn's algorithm for topological sort."
+}
+{
+  "instruction": "Explain Prim's algorithm",
+  "output": "Prim grows MST from a start node, always adding the cheapest edge connecting tree to a new vertex."
+}
+{
+  "instruction": "Solve Maximum Depth of Binary Tree",
+  "output": "Recursively compute max of left and right subtree depths plus one. Base case: null returns 0."
+}
+{
+  "instruction": "Explain Bitwise tricks for power of two",
+  "output": "A number is power of two if n > 0 and (n & (n - 1)) == 0."
+}
+{
+  "instruction": "Solve Symmetric Tree",
+  "output": "Check if left subtree mirrors right subtree recursively: compare left.left with right.right and left.right with right.left."
+}
+{
+  "instruction": "Explain Kadane's algorithm",
+  "output": "Kadane's algorithm finds maximum subarray sum in O(n): keep local max ending here and global max."
+}
+{
+  "instruction": "Solve Pascal's Triangle",
+  "output": "Each row starts and ends with 1; interior elements are sum of two above: dp[i][j] = dp[i-1][j-1] + dp[i-1][j]."
+}
+{
+  "instruction": "Explain Reservoir sampling",
+  "output": "Reservoir sampling selects k random items from a stream of unknown length with equal probability."
+}
+{
+  "instruction": "Solve Unique Paths",
+  "output": "Use combinatorics: C(m+n-2, m-1) or DP where dp[i][j] = dp[i-1][j] + dp[i][j-1]."
+}
+{
+  "instruction": "Explain Red-Black tree invariants",
+  "output": "Red-Black tree has: root black, red nodes have black children, all paths from root to leaves have same black height."
+}
+{
+  "instruction": "Solve Invert Binary Tree",
+  "output": "Recursively swap left and right children of each node. Base case: null returns null."
+}
+{
+  "instruction": "Explain Floyd-Warshall algorithm",
+  "output": "Floyd-Warshall finds all-pairs shortest paths using dynamic programming with O(V^3) time."
+}
+{
+  "instruction": "Solve Longest Common Prefix",
+  "output": "Start with first string as prefix, then compare with each string, trimming prefix until it matches all."
+}
+{
+  "instruction": "Explain Sieve of Eratosthenes",
+  "output": "Sieve marks non-primes by iterating p from 2 to sqrt(n), marking multiples p^2, p^2+p, ... as composite."
+}
+{
+  "instruction": "Solve 3Sum",
+  "output": "Sort array, fix first element, then use two pointers to find pairs summing to -first. Skip duplicates."
+}
+{
+  "instruction": "Explain Rolling hash",
+  "output": "Rolling hash computes hash of a sliding window efficiently using a base and modulus. Used in Rabin-Karp."
+}
+{
+  "instruction": "Solve Power of Two",
+  "output": "Return n > 0 and (n & (n - 1)) == 0. Or check if log2(n) is integer."
+}
+{
+  "instruction": "Explain Suffix array",
+  "output": "Suffix array lists all suffixes of a string in lexicographic order, enabling fast substring searches."
+}
+{
+  "instruction": "Solve Longest Increasing Subsequence",
+  "output": "Use patience sorting or DP with binary search: maintain tails array where tails[i] is smallest ending of i-length increasing subsequence."
+}
+{
+  "instruction": "Explain Segment tree",
+  "output": "Segment tree stores aggregates for intervals, allowing O(log n) range queries and point updates."
+}
+{
+  "instruction": "Solve Coin Change 2",
+  "output": "Use DP counting combinations: dp[0]=1, for each coin, update dp[amount] += dp[amount - coin]."
+}
+{
+  "instruction": "Explain Fenwick tree",
+  "output": "Fenwick tree (BIT) supports prefix sum queries and point updates in O(log n) with less memory than segment tree."
+}
+{
+  "instruction": "Solve Partition Equal Subset Sum",
+  "output": "If total sum odd, return false. Use DP boolean array: dp[i] true if subset sum i possible."
+}
+{
+  "instruction": "Explain A* search",
+  "output": "A* uses f(n) = g(n) + h(n) where g is cost from start, h is heuristic to goal. Finds optimal path with admissible heuristic."
+}
+{
+  "instruction": "Solve Minimum Window Substring",
+  "output": "Use sliding window with two pointers and frequency maps. Expand right to include all chars, then shrink left to minimize."
+}
+{
+  "instruction": "Explain Union-Find",
+  "output": "Union-Find supports union and find operations near O(1) with path compression and union by rank."
+}
+{
+  "instruction": "Solve Decode Ways",
+  "output": "DP: dp[i] = dp[i-1] (if s[i] != '0') + dp[i-2] (if 10 <= s[i-1:i+1] <= 26)."
+}
+{
+  "instruction": "Explain Boyer-Moore string search",
+  "output": "Boyer-Moore uses bad character and good suffix heuristics to skip alignments, often sublinear in practice."
+}
+{
+  "instruction": "Solve Next Permutation",
+  "output": "Find first decreasing element from right, then swap with next larger element, reverse suffix."
+}
+{
+  "instruction": "Explain Bellman-Ford algorithm",
+  "output": "Bellman-Ford finds shortest paths with negative edges, detects negative cycles. O(VE) time."
+}
+{
+  "instruction": "Solve Gas Station",
+  "output": "If total gas < total cost, return -1. Track running sum, reset start when sum goes negative."
+}
+{
+  "instruction": "Explain Tournament tree",
+  "output": "Tournament tree (loser tree) finds minimum or maximum using a binary tree of comparisons."
+}
+{
+  "instruction": "Solve Candy",
+  "output": "Two passes: left to right give 1 more if rating higher than left, then right to left enforce same rule."
+}
+{
+  "instruction": "Explain Bloom filter",
+  "output": "Bloom filter is probabilistic set with false positives but no false negatives, using multiple hash functions."
+}
+{
+  "instruction": "Solve Integer to Roman",
+  "output": "Use greedy: map values to symbols, subtract largest possible repeatedly."
+}
+{
+  "instruction": "Explain Dancing Links",
+  "output": "Dancing Links (DLX) efficiently implements Algorithm X for exact cover problems like Sudoku."
+}
+{
+  "instruction": "Solve Roman to Integer",
+  "output": "Iterate left to right, add value; if current < next, subtract current instead."
+}
+{
+  "instruction": "Explain Skip list",
+  "output": "Skip list is probabilistic data structure with multiple layers for O(log n) average search, insert, delete."
+}
+{
+  "instruction": "Solve Sort Colors",
+  "output": "Use Dutch national flag algorithm with three pointers: low for 0, mid for 1, high for 2."
+}
+{
+  "instruction": "Explain Treap",
+  "output": "Treap is BST + heap: each node has random priority, maintaining heap property on priority."
+}
+{
+  "instruction": "Solve Combination Sum",
+  "output": "Use backtracking: explore candidates, allow reuse, skip when target < 0, add when target == 0."
+}
+{
+  "instruction": "Explain Manacher's algorithm",
+  "output": "Manacher's finds longest palindromic substring in O(n) using mirrored centers and expansion."
+}
+{
+  "instruction": "Solve Word Search",
+  "output": "DFS with backtracking on grid, marking visited cells, checking boundaries and character matches."
+}
+{
+  "instruction": "Explain Knuth-Morris-Pratt (KMP)",
+  "output": "KMP precomputes longest proper prefix which is also suffix (LPS array) to avoid re-scanning text."
+}
+{
+  "instruction": "Solve Minimum Cost Climbing Stairs",
+  "output": "DP: dp[i] = cost[i] + min(dp[i-1], dp[i-2]). Start from index 0 or 1, return min of last two."
+}
+{
+  "instruction": "Explain Floyd's cycle detection",
+  "output": "Floyd's uses tortoise and hare: if they meet, cycle exists; finding cycle start requires another phase."
+}
+{
+  "instruction": "Solve Valid Sudoku",
+  "output": "Use three sets for rows, cols, boxes. For each cell, check if number already in corresponding set."
+}
+{
+  "instruction": "Explain Fenwick tree range updates",
+  "output": "Use two BITs for range updates and point queries, or difference array technique."
+}
+{
+  "instruction": "Solve Trapping Rain Water",
+  "output": "Two pointers: maintain left max and right max, add water where current height is less than min of maxes."
+}
+{
+  "instruction": "Explain Z-algorithm",
+  "output": "Z-algorithm computes Z-array where Z[i] = longest substring starting at i matching prefix, O(n) time."
+}
+{
+  "instruction": "Solve N-Queens",
+  "output": "Backtracking: place queens row by row, track columns and diagonals using sets or boolean arrays."
+}
+{
+  "instruction": "Explain Counting sort",
+  "output": "Counting sort counts occurrences of each value, then computes prefix sums to place elements in sorted order. O(n+k)."
+}
+{
+  "instruction": "Solve Palindrome Linked List",
+  "output": "Find middle, reverse second half, compare with first half. Restore if needed."
+}
+{
+  "instruction": "Explain Radix sort",
+  "output": "Radix sort sorts by digits LSD or MSD using stable counting sort per digit. O(d*(n+k))."
+}
+{
+  "instruction": "Solve Implement Trie",
+  "output": "Each node has children array of size 26 and boolean isEnd. Insert, search, startsWith operations."
+}
+{
+  "instruction": "Explain Topological sorting with DFS",
+  "output": "Mark visited states: 0=unvisited, 1=visiting, 2=visited. Add node to stack after exploring."
+}
+{
+  "instruction": "Solve Best Time to Buy II",
+  "output": "Add profit whenever price[i] > price[i-1] (sum all positive differences)."
+}
+{
+  "instruction": "Explain Rabin-Karp",
+  "output": "Rabin-Karp computes hash of pattern and rolling hash of text windows; checks only when hash matches."
+}
+{
+  "instruction": "Solve Add Two Numbers (Linked Lists)",
+  "output": "Iterate with carry, sum digits from both lists plus carry, create new node for digit % 10."
+}
+{
+  "instruction": "Explain Fisher-Yates shuffle",
+  "output": "Iterate from last to first, swap current element with random index from 0 to current inclusive."
+}
+{
+  "instruction": "Solve Construct Binary Tree from Preorder and Inorder",
+  "output": "First element of preorder is root. Find root in inorder, recursively build left and right subtrees."
+}
+{
+  "instruction": "Explain Binary Indexed Tree construction",
+  "output": "BIT array of size n+1. For update at i, add value to all ancestors i += i&-i. Query sum from 1 to i: subtract i -= i&-i."
+}
+{
+  "instruction": "Solve Rotate Image (matrix)",
+  "output": "Transpose matrix then reverse each row. Or reverse rows then transpose."
+}
+{
+  "instruction": "Explain Morris traversal",
+  "output": "Morris traversal uses threaded binary tree to do inorder traversal without stack or recursion, O(1) space."
+}
+{
+  "instruction": "Solve Subarray Sum Equals K",
+  "output": "Use hashmap of prefix sums. For each sum, check if sum - k exists in map, add count."
+}
+{
+  "instruction": "Explain Johnson's algorithm",
+  "output": "Johnson reweights edges using Bellman-Ford to make all non-negative, then runs Dijkstra from each vertex."
+}
+{
+  "instruction": "Solve Regular Expression Matching",
+  "output": "DP: dp[i][j] = dp[i-1][j-1] if match, or handle '*' as zero or more preceding characters."
+}
+{
+  "instruction": "Explain Interval scheduling",
+  "output": "Maximum non-overlapping intervals: sort by end time, greedily select earliest finishing compatible intervals."
+}
+{
+  "instruction": "Solve Wildcard Matching",
+  "output": "DP: '*' matches empty or one char, '?' matches any single char. Use two pointers for O(m+n) greedy."
+}
+{
+  "instruction": "Explain Union-Find path compression",
+  "output": "During find, set parent[x] = find(parent[x]) to flatten tree, making future finds O(alpha(n))."
+}
+{
+  "instruction": "Solve Perfect Squares",
+  "output": "DP: dp[i] = min(dp[i - j*j] + 1) for j*j <= i. Also solvable by BFS or Lagrange's theorem."
+}
+{
+  "instruction": "Explain BFS for shortest path in unweighted graph",
+  "output": "BFS guarantees shortest path because it explores in layers of increasing distance from source."
+}
+{
+  "instruction": "Solve Longest Valid Parentheses",
+  "output": "Use stack with indices; push -1 as base. On ')', pop, if stack empty push current index, else update max with i - stack.top()."
+}
+{
+  "instruction": "Explain Counting inversions",
+  "output": "Count inversions using merge sort: when merging, if left[i] > right[j], all remaining left elements are inversions."
+}
+{
+  "instruction": "Solve Maximal Rectangle",
+  "output": "Convert to Largest Rectangle in Histogram for each row with cumulative heights."
+}
+{
+  "instruction": "Explain Strassen's matrix multiplication",
+  "output": "Strassen multiplies 2x2 matrices with 7 multiplications instead of 8, reducing O(n^3) to O(n^log2(7))."
+}
+{
+  "instruction": "Solve Largest Rectangle in Histogram",
+  "output": "Use stack to find previous and next smaller elements, compute area = heights[i] * (nextSmaller - prevSmaller - 1)."
+}
+{
+  "instruction": "Explain Prim vs Kruskal",
+  "output": "Prim works better for dense graphs, Kruskal for sparse; both find MST but Prim grows tree, Kruskal adds edges."
+}
+{
+  "instruction": "Solve Reconstruct Itinerary",
+  "output": "Hierholzer's algorithm for Eulerian path: DFS on adjacency lists sorted lexicographically, post-order addition."
+}
+{
+  "instruction": "Explain Burrows-Wheeler Transform",
+  "output": "BWT permutes string to group similar characters, improving compression. Reversible with last column and first column."
+}
+{
+  "instruction": "Solve Alien Dictionary",
+  "output": "Build graph from adjacent word pairs, then topological sort. Detect cycle for invalid ordering."
+}
+{
+  "instruction": "Explain RSA algorithm",
+  "output": "RSA uses modular arithmetic: choose p,q, compute n=pq, φ=(p-1)(q-1), choose e, compute d ≡ e⁻¹ mod φ."
+}
+{
+  "instruction": "Solve Serialize and Deserialize Binary Tree",
+  "output": "Use preorder traversal with null markers. Recursively build tree from queue of values."
+}
+{
+  "instruction": "Explain LZW compression",
+  "output": "LZW builds dictionary of strings, outputs codes for longest matches, adds new strings to dictionary."
+}
+{
+  "instruction": "Solve Longest Consecutive Sequence",
+  "output": "Use hash set. For each number, if num-1 not in set, count consecutive streak starting from num."
+}
+{
+  "instruction": "Explain Ford-Fulkerson",
+  "output": "Ford-Fulkerson finds max flow using augmenting paths (DFS) until no path exists. O(E * max_flow)."
+}
+{
+  "instruction": "Solve Scramble String",
+  "output": "Recursively check if strings are scramble: compare sorted chars, then check split possibilities without swap or with swap."
+}
+{
+  "instruction": "Explain Edmonds-Karp",
+  "output": "Edmonds-Karp is Ford-Fulkerson with BFS for augmenting paths, O(VE^2) complexity."
+}
+{
+  "instruction": "Solve Palindrome Partitioning",
+  "output": "Backtracking: for each prefix, if palindrome, recursively partition remaining substring."
+}
+{
+  "instruction": "Explain Linear programming relaxation",
+  "output": "LP relaxation solves integer programming without integrality constraints, giving lower bound for minimization."
+}
+{
+  "instruction": "Solve Word Ladder",
+  "output": "BFS from beginWord to endWord, changing one letter at a time, using set for wordList."
+}
+{
+  "instruction": "Explain Simulated annealing",
+  "output": "Simulated annealing accepts worse solutions with decreasing probability to escape local optima."
+}
+{
+  "instruction": "Solve Remove Nth Node from End",
+  "output": "Use two pointers: first moves n steps ahead, then both move until first reaches end, remove second's next."
+}
+{
+  "instruction": "Explain Genetic algorithms",
+  "output": "Genetic algorithms evolve solutions using selection, crossover, mutation over generations."
+}
+{
+  "instruction": "Solve Flatten Binary Tree to Linked List",
+  "output": "Recursively flatten left and right, attach left to right, then original right to end of left."
+}
+{
+  "instruction": "Explain Bitwise tricks for absolute value",
+  "output": "abs(x) = (x + (x >> 31)) ^ (x >> 31) for 32-bit signed ints."
+}
+{
+  "instruction": "Solve Path Sum II",
+  "output": "DFS with backtracking: track current path and sum, add to result when leaf and sum matches target."
+}
+{
+  "instruction": "Explain Karatsuba multiplication",
+  "output": "Karatsuba splits numbers, uses 3 multiplications instead of 4: ac, bd, (a+b)(c+d). O(n^log2(3))."
+}
+{
+  "instruction": "Solve Sum Root to Leaf Numbers",
+  "output": "DFS: pass current number = parent*10 + node.val. Add to sum when leaf reached."
+}
+{
+  "instruction": "Explain Fast Fourier Transform",
+  "output": "FFT computes polynomial multiplication in O(n log n) using complex roots of unity and divide-and-conquer."
+}
+{
+  "instruction": "Solve Reorder List",
+  "output": "Find middle, reverse second half, then interleave first and reversed second halves."
+}
+{
+  "instruction": "Explain Run-length encoding",
+  "output": "RLE compresses runs of identical characters into count+char pairs. Simple but effective for repetitive data."
+}
+{
+  "instruction": "Solve Minimum Size Subarray Sum",
+  "output": "Sliding window: expand right, shrink left when sum >= target, track min length."
+}
+{
+  "instruction": "Explain Huffman coding",
+  "output": "Huffman builds optimal prefix tree using min-heap: combine two smallest frequencies, repeat."
+}
+{
+  "instruction": "Solve Remove Duplicates from Sorted Array",
+  "output": "Two pointers: i for result position, j to scan. Copy when new element found."
+}
+{
+  "instruction": "Explain Levenshtein distance",
+  "output": "DP: dp[i][j] = min(insert, delete, replace) + cost. Edit distance between strings."
+}
+{
+  "instruction": "Solve Rotate List",
+  "output": "Make list circular, move head by (n - k % n) steps, break circle."
+}
+{
+  "instruction": "Explain Viterbi algorithm",
+  "output": "Viterbi finds most likely sequence of hidden states in HMM using dynamic programming."
+}
+{
+  "instruction": "Solve Partition Labels",
+  "output": "Record last occurrence of each char. Expand current partition's end, when i == end, partition ends."
+}
+{
+  "instruction": "Explain CYK algorithm",
+  "output": "CYK parses context-free grammars in Chomsky normal form using DP, O(n^3) time."
+}
+{
+  "instruction": "Solve Find All Anagrams in a String",
+  "output": "Sliding window with frequency arrays. When window matches pattern freq, add start index."
+}
+{
+  "instruction": "Explain Minimax algorithm",
+  "output": "Minimax assumes optimal play from both players, maximizing player's advantage, minimizing opponent's."
+}
+{
+  "instruction": "Solve Kth Smallest Element in BST",
+  "output": "Inorder traversal with counter. Stop when counter reaches k. Or use augmented tree with size."
+}
+{
+  "instruction": "Explain Alpha-beta pruning",
+  "output": "Alpha-beta pruning cuts branches in minimax tree that cannot influence final decision, improving efficiency."
+}
+{
+  "instruction": "Solve Isomorphic Strings",
+  "output": "Use two maps mapping s->t and t->s. Check consistency for each character pair."
+}
+{
+  "instruction": "Explain Hill climbing",
+  "output": "Hill climbing iteratively moves to better neighbor, gets stuck at local maxima without restart."
+}
+{
+  "instruction": "Solve Minimum Number of Arrows to Burst Balloons",
+  "output": "Sort by end coordinate, shoot arrow at end, pop all balloons starting ≤ arrow end."
+}
+{
+  "instruction": "Explain Beam search",
+  "output": "Beam search keeps top k candidates at each step, trade-off between quality and speed."
+}
+{
+  "instruction": "Solve Task Scheduler",
+  "output": "Greedy: place most frequent tasks first, idle slots = (maxFreq-1)*(n+1) - other tasks fill idles."
+}
+{
+  "instruction": "Explain Chain of responsibility pattern",
+  "output": "Chain of responsibility passes request along chain of handlers until one handles it."
+}
+{
+  "instruction": "Solve Add Strings",
+  "output": "Two pointers from end, carry = sum/10, digit = sum%10, build result in reverse."
+}
+{
+  "instruction": "Explain Observer pattern",
+  "output": "Observer defines one-to-many dependency; subjects notify observers of state changes."
+}
+{
+  "instruction": "Solve Multiply Strings",
+  "output": "Use array for result. For i from m-1 to 0, j from n-1 to 0, add product to result[i+j+1], handle carry."
+}
+{
+  "instruction": "Explain Singleton pattern",
+  "output": "Singleton ensures only one instance, provides global access. Lazy initialization with double-checked locking."
+}
+{
+  "instruction": "Solve Plus One",
+  "output": "Add 1 from end, handle carry. If all digits become 9, create new array with leading 1."
+}
+{
+  "instruction": "Explain Factory pattern",
+  "output": "Factory defines interface for creating objects, letting subclasses decide which class to instantiate."
+}
+{
+  "instruction": "Solve Sqrt(x)",
+  "output": "Binary search between 0 and x, find largest mid where mid*mid <= x. Return mid."
+}
+{
+  "instruction": "Explain Strategy pattern",
+  "output": "Strategy defines family of algorithms, makes them interchangeable, lets algorithm vary independently."
+}
+{
+  "instruction": "Solve Power(x, n)",
+  "output": "Fast exponentiation: if n negative, compute 1/pow(x, -n). Recursively compute pow(x, n/2)."
+}
+{
+  "instruction": "Explain Decorator pattern",
+  "output": "Decorator attaches additional responsibilities dynamically, providing flexible alternative to subclassing."
+}
+{
+  "instruction": "Solve Majority Element II",
+  "output": "Boyer-Moore extension: two candidates with counts. Elements with count > n/3 can be at most two."
+}
+{
+  "instruction": "Explain Adapter pattern",
+  "output": "Adapter converts interface of a class into another interface clients expect, bridging incompatibility."
+}
+{
+  "instruction": "Solve Compare Version Numbers",
+  "output": "Split by '.', compare numeric values segment by segment, pad with zeros."
+}
+{
+  "instruction": "Explain Proxy pattern",
+  "output": "Proxy provides surrogate or placeholder for another object to control access, add logging, lazy loading."
+}
+{
+  "instruction": "Solve Find Peak Element",
+  "output": "Binary search: if mid < mid+1, peak on right; else peak on left (including mid)."
+}
+{
+  "instruction": "Explain Template method pattern",
+  "output": "Template method defines algorithm skeleton, lets subclasses override steps without changing structure."
+}
+{
+  "instruction": "Solve Search in Rotated Sorted Array",
+  "output": "Binary search with extra condition: identify sorted half, check if target lies there."
+}
+{
+  "instruction": "Explain Command pattern",
+  "output": "Command encapsulates request as object, parameterizing clients with queues, logs, and undo."
+}
+{
+  "instruction": "Solve Find First and Last Position in Sorted Array",
+  "output": "Binary search for left boundary (first >= target) and right boundary (first > target) - 1."
+}
+{
+  "instruction": "Explain Memento pattern",
+  "output": "Memento captures and externalizes object's state without violating encapsulation, enabling undo."
+}
+{
+  "instruction": "Solve Search Insert Position",
+  "output": "Binary search: return left pointer when low > high. Insert position where target would be."
+}
+{
+  "instruction": "Explain State pattern",
+  "output": "State allows an object to alter its behavior when its internal state changes, appearing to change class."
+}
+{
+  "instruction": "Solve Valid Perfect Square",
+  "output": "Binary search between 0 and num, check mid*mid against num, adjust search range accordingly."
+}
+{
+  "instruction": "Explain Visitor pattern",
+  "output": "Visitor separates algorithm from object structure, allowing new operations without modifying classes."
+}
+{
+  "instruction": "Solve Climbing Stairs",
+  "output": "DP: ways[i] = ways[i-1] + ways[i-2]. Base cases: ways[0]=1, ways[1]=1."
+}
+{
+  "instruction": "Explain Builder pattern",
+  "output": "Builder separates construction of complex object from its representation, allowing step-by-step creation."
+}
+{
+  "instruction": "Solve Edit Distance",
+  "output": "DP: dp[i][j] = min(dp[i-1][j]+1, dp[i][j-1]+1, dp[i-1][j-1]+cost) where cost=0 if match else 1."
+}
+{
+  "instruction": "Explain Composite pattern",
+  "output": "Composite composes objects into tree structures, allowing clients to treat individual and compositions uniformly."
+}
+{
+  "instruction": "Solve Decode String",
+  "output": "Use stack: push current string and repeat count when '[' encountered, pop and build string when ']' encountered."
+}
+{
+  "instruction": "Explain Flyweight pattern",
+  "output": "Flyweight uses shared objects to minimize memory usage, useful when many similar objects are needed."
+}
+{
+  "instruction": "Solve Count and Say",
+  "output": "Iteratively build next string by counting consecutive characters in current string."
+}
+{
+  "instruction": "Explain Bridge pattern",
+  "output": "Bridge decouples abstraction from implementation, allowing them to vary independently."
+}
+{
+  "instruction": "Solve Longest Palindromic Substring",
+  "output": "Expand around center for each index (and between indices) to find longest palindrome."
+}
+{
+  "instruction": "Explain Prototype pattern",
+  "output": "Prototype creates new objects by copying existing ones, allowing for dynamic object creation."
+}
+{
+  "instruction": "Solve ZigZag Conversion",
+  "output": "Use an array of strings for each row, iterate through characters and append to corresponding row, then concatenate."
+}
+{
+  "instruction": "Explain Chain of responsibility pattern",
+  "output": "Chain of responsibility passes request along chain of handlers until one handles it."
+}
+{
+  "instruction": "Solve String to Integer (atoi)",
+  "output": "Trim whitespace, handle optional sign, convert digits until non-digit, clamp to int range."
+}
+{
+  "instruction": "Explain Observer pattern",
+  "output": "Observer defines one-to-many dependency; subjects notify observers of state changes."
+}
+{
+  "instruction": "Solve Implement strStr()",
+  "output": "Use built-in find method or implement KMP for efficient substring search."
+}
+{
+  "instruction": "Explain Singleton pattern",
+  "output": "Singleton ensures only one instance, provides global access. Lazy initialization with double-checked locking."
+}
+{
+  "instruction": "Solve Count Primes",
+  "output": "Use Sieve of Eratosthenes to count primes up to n."
+}
+{
+  "instruction": "Explain Factory pattern",
+  "output": "Factory defines interface for creating objects, letting subclasses decide which class to instantiate."
+}
+{
+  "instruction": "Solve Valid Parentheses",
+  "output": "Use stack to match opening and closing brackets. Return false if mismatch or stack not empty at end."
+}
+{
+  "instruction": "Explain Strategy pattern",
+  "output": "Strategy defines family of algorithms, makes them interchangeable, lets algorithm vary independently."
+}
+{
+  "instruction": "Solve Merge Two Sorted Lists",
+  "output": "Use two pointers to merge lists into new sorted list."
+}
+{
+  "instruction": "Explain Decorator pattern",
+  "output": "Decorator attaches additional responsibilities dynamically, providing flexible alternative to subclassing."
+}
+{
+  "instruction": "Solve Generate Parentheses",
+  "output": "Use backtracking: add '(' if open < n, add ')' if close < open."
+}
+{
+  "instruction": "Explain Adapter pattern",
+  "output": "Adapter converts interface of a class into another interface clients expect, bridging incompatibility."
+}
+{
+  "instruction": "Solve Merge k Sorted Lists",
+  "output": "Use a min-heap to efficiently merge k sorted lists."
+}
+{
+  "instruction": "Explain Proxy pattern",
+  "output": "Proxy provides surrogate or placeholder for another object to control access, add logging, lazy loading."
+}
+{
+  "instruction": "Solve Swap Nodes in Pairs",
+  "output": "Iteratively or recursively swap pairs of nodes, adjusting pointers accordingly."
+}
+{
+  "instruction": "Explain Template method pattern",
+  "output": "Template method defines algorithm skeleton, lets subclasses override steps without changing structure."
+}
+{
+  "instruction": "Solve Reverse Nodes in k-Group",
+  "output": "Reverse every k nodes in the list, handle remaining nodes if less than k."
+}
+{
+  "instruction": "Explain Command pattern",
+  "output": "Command encapsulates request as object, parameterizing clients with queues, logs, and undo."
+}
+{
+  "instruction": "Solve Remove Duplicates from Sorted List II",
+  "output": "Use dummy head and two pointers to skip all duplicates, only keep unique nodes."
+}
+{
+  "instruction": "Explain Memento pattern",
+  "output": "Memento captures and externalizes object's state without violating encapsulation, enabling undo."
+}
+{
+  "instruction": "Solve Remove Nth Node from End of List",
+  "output": "Use two pointers: first moves n steps ahead, then both move until first reaches end, remove second's next."
+}
+{
+  "instruction": "Explain State pattern",
+  "output": "State allows an object to alter its behavior when its internal state changes, appearing to change class."
+}
+{
+  "instruction": "Solve Add Two Numbers",
+  "output": "Iterate with carry, sum digits from both lists plus carry, create new node for digit % 10."
+}
+{
+  "instruction": "Explain Visitor pattern",
+  "output": "Visitor separates algorithm from object structure, allowing new operations without modifying classes."
+}
+{
+  "instruction": "Solve Add Two Numbers II",
+  "output": "Use stacks to reverse lists, then add with carry, create new list in reverse order."
+}

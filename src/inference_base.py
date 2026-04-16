@@ -14,8 +14,9 @@ def generate_base(prompt):
     output = model.generate(
         **inputs,
         max_new_tokens=120,
-        temperature=0.7,
-        do_sample=True
+        temperature=0.1,
+        do_sample=False,
+        repetition_penalty=1.2
     )
 
     return tokenizer.decode(output[0], skip_special_tokens=True)

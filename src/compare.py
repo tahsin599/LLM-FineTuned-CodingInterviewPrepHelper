@@ -22,7 +22,7 @@ def compare(prompt):
 
 if __name__ == "__main__":
     prompt = """### Instruction:
-Solve Two Sum problem
+Solve minimum subarray  problem
 ### Output:
 """
 
