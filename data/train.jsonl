@@ -1,0 +1,20 @@
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nTwo Sum\nGiven an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.\n### Output:\nUse a hash map to store each number and its index. For each element, check if target - num exists in the map. Return indices when found. Time complexity O(n)."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nValid Parentheses\n### Output:\nUse a stack. Push opening brackets, and for closing brackets check if stack top matches. If mismatch return false."}
+{"text":"### Instruction:\nGive a hint\n### Input:\nLongest Substring Without Repeating Characters\n### Output:\nUse sliding window with a hashmap to track last seen index of characters."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nBest Time to Buy and Sell Stock\n### Output:\nTrack minimum price so far and compute maximum profit at each step."}
+{"text":"### Instruction:\nExplain approach\n### Input:\nBinary Search\n### Output:\nDivide array into halves and compare mid element. Reduce search space logarithmically O(log n)."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nMerge Two Sorted Lists\n### Output:\nUse two pointers to compare nodes and build a new merged linked list."}
+{"text":"### Instruction:\nDebug the code\n### Input:\nfor i in range(5)\n    print(i)\n### Output:\nMissing colon after for loop. Correct version: for i in range(5): print(i)."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nClimbing Stairs\n### Output:\nDynamic programming. dp[i] = dp[i-1] + dp[i-2] (Fibonacci pattern)."}
+{"text":"### Instruction:\nExplain concept\n### Input:\nHashing in data structures\n### Output:\nHashing maps keys to values using a hash function for O(1) average lookup."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nMaximum Subarray\n### Output:\nUse Kadane’s algorithm to track current sum and reset if it becomes negative."}
+{"text":"### Instruction:\nGive hint\n### Input:\nNumber of Islands\n### Output:\nUse DFS or BFS to traverse connected components in a grid."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nReverse Linked List\n### Output:\nUse three pointers: prev, curr, next to reverse links iteratively."}
+{"text":"### Instruction:\nExplain concept\n### Input:\nStack vs Queue\n### Output:\nStack is LIFO (Last In First Out), Queue is FIFO (First In First Out)."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nFind Duplicate Number\n### Output:\nUse Floyd’s cycle detection algorithm or hash set to detect duplicates."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nGroup Anagrams\n### Output:\nUse a hashmap where key is sorted string and value is list of anagrams."}
+{"text":"### Instruction:\nGive hint\n### Input:\nLongest Palindromic Substring\n### Output:\nExpand around center technique for each index."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nMinimum Depth of Binary Tree\n### Output:\nUse BFS level order traversal and return first leaf level."}
+{"text":"### Instruction:\nExplain concept\n### Input:\nBig O notation\n### Output:\nIt describes the worst-case time complexity growth rate of an algorithm."}
+{"text":"### Instruction:\nSolve this coding interview problem\n### Input:\nRotate Array\n### Output:\nReverse entire array, then reverse first k and remaining parts."}
+{"text":"### Instruction:\nDebug code\n### Input:\nprint('Hello World'\n### Output:\nMissing closing parenthesis in print statement."}
