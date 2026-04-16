@@ -5,8 +5,13 @@ from config import OUTPUT_DIR, BATCH_SIZE, EPOCHS, LR
 
 
 def train():
-    dataset = load_data("data/train.jsonl")
+    dataset, tokenizer = load_data("data/train.jsonl")
     model = load_model()
+
+    data_collator = DataCollatorForLanguageModeling(
+        tokenizer=tokenizer,   # ✅ FIXED HERE
+        mlm=False
+    )
 
     args = TrainingArguments(
         output_dir=OUTPUT_DIR,
@@ -15,7 +20,7 @@ def train():
         learning_rate=LR,
         logging_steps=10,
         save_steps=200,
-        fp16=True,
+        fp16=False,   # safer for CPU
         report_to="none"
     )
 
@@ -23,7 +28,7 @@ def train():
         model=model,
         args=args,
         train_dataset=dataset,
-        data_collator=DataCollatorForLanguageModeling(tokenizer=None, mlm=False)
+        data_collator=data_collator
     )
 
     trainer.train()
